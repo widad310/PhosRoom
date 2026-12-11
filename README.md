@@ -1,6 +1,12 @@
 # PhosRoom
 
-**PhosRoom** is a web application developed using the Laravel framework. This repository contains the application's source code, database resources, frontend assets, and configuration files.
+📌 About the Project
+
+PhosRoom is a coworking space reservation management platform developed in 2025 as part of an internship at OCP Group (Morocco) in the Systems and Development field.
+
+The project aims to provide a digital solution for managing reservations within a coworking environment. It focuses on organizing the reservation process and supporting the management of shared workspaces through a centralized web application.
+
+The application was developed using the Laravel framework, with a MySQL database for data management.
 
 ## 📌 Project Structure
 
