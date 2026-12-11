@@ -1,0 +1,132 @@
+/* public/css/style.css */
+@import url('https://fonts.googleapis.com/css?family=Poppins:600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+input {
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  width: 2000px;
+  height: 2000px;
+  border-radius: 50%;
+  background: linear-gradient(-45deg, #1de9b6, #1dc4e9);
+  top: -10%;
+  left: -50%;
+  transform: translateY(-50%);
+  transition: 1.8s ease-in-out;
+  z-index: 6;
+}
+
+.forms-container {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+}
+
+.signin-signup {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  background-color: #f0f0f0;
+  border-radius: 55px;
+  padding: 10px;
+  width: 100%;
+}
+
+.input-field i {
+  padding: 10px;
+  color: #999;
+}
+
+.input-field input {
+  border: none;
+  background: none;
+  outline: none;
+  width: 100%;
+}
+
+.btn {
+  border: none;
+  outline: none;
+  background: #1dc4e9;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 49px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.5s;
+}
+
+.btn:hover {
+  background: #1de9b6;
+}
+
+.panels-container {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 6;
+  padding: 0 50px;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.panel .content {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.panel .btn {
+  background: transparent;
+  border: 2px solid #1dc4e9;
+}
+
+/* === Transition entre Sign In et Sign Up === */
+.container.sign-up-mode::before {
+    left: 50%;
+  }
+  
+  .container.sign-up-mode .signin-signup {
+    flex-direction: column-reverse;
+  }
+  

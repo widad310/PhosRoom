@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+credential.json
+vendor/
+node_modules/
+.idea/
+.vscode/
+
+/phosRoom/
+
