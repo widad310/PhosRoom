@@ -1,12 +1,25 @@
 # PhosRoom
-
 📌 About the Project
 
-PhosRoom is a coworking space reservation management platform developed in 2025 as part of an internship at OCP Group (Morocco) in the Systems and Development field.
+PhosRoom is a web-based room and space reservation management application developed for OCP Group, designed to support the activities of its Industrial Competence Center.
 
-The project aims to provide a digital solution for managing reservations within a coworking environment. It focuses on organizing the reservation process and supporting the management of shared workspaces through a centralized web application.
+The application aims to centralize and simplify the management of the center's spaces by providing a digital platform for organizing room reservations and managing availability.
 
-The application was developed using the Laravel framework, with a MySQL database for data management.
+It helps streamline reservation operations, improve space utilization, and facilitate the overall management of the center's resources.
+
+🎯 Main Objectives
+
+Centralize room and space reservation management.
+
+Facilitate the organization and tracking of reservations.
+
+Manage room availability.
+
+Simplify the management of the center's spaces.
+
+Provide a centralized platform for reservation-related operations.
+
+🛠️ Technologies
 
 ## 📌 Project Structure
 
